@@ -340,7 +340,7 @@ const ITEMS=[
  {name:"Choco Flan",price:"$50 a dozen",desc:"Rich chocolate cake beneath silky flan.",img:"images/choco-flan.jpg",alt:"Mini choco flans topped with whipped cream and a fresh strawberry, arranged on a dessert display"},
  {name:"Churro Cheesecake",price:"$50 a whole cake",desc:"Cinnamon-sugar churro layers with creamy cheesecake.",img:"images/churro-cheesecake.jpg",alt:"Churro cheesecake drizzled with sweetened condensed milk and framed with fresh strawberries"}
 ];
-document.getElementById('menuGrid').innerHTML=ITEMS.map(i=>`<li class="menu-card"><img src="${i.img}" alt="${i.alt}" loading="lazy"${i.pos?` style="object-position:${i.pos}"`:""}><div><h3>${i.name}</h3><p class="price">${i.price}</p><p class="desc">${i.desc}</p></div></li>`).join('');
+document.getElementById('menuGrid').innerHTML=ITEMS.map(i=>`<li class="menu-card"><img src="${i.img}" alt="${i.alt}" loading="lazy"${i.pos?` style="object-position:${i.pos}"`:""}><div><h3>${i.name}</h3><p class="desc">${i.desc}</p></div></li>`).join('');
 
 const ORDER=[
  {id:"shooters",name:"Cheesecake Shooters",unit:"dozen",flavors:["Banana Pudding", "Biscoff", "Chocolate Chip Cookie", "Ferrero Rocher", "Key Lime", "Kinder Bueno", "Lemon Raspberry", "Mazapan", "Oreo", "Pineapple Coconut", "Plain", "Reese's", "Snickers", "Strawberry Crunch"],prices:{"Banana Pudding":40,"Biscoff":40,"Chocolate Chip Cookie":40,"Ferrero Rocher":40,"Key Lime":40,"Kinder Bueno":40,"Lemon Raspberry":40,"Mazapan":40,"Oreo":40,"Pineapple Coconut":40,"Plain":40,"Reese's":40,"Snickers":40,"Strawberry Crunch":40}},
