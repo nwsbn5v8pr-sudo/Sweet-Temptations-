@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nwsbn5v8pr-sudo.github.io/Sweet-Temptations-/sitemap.xml
